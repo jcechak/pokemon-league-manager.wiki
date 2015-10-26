@@ -1,5 +1,3 @@
-## Guidelines
-
 This document briefly summarizes best practices which should be used when working on this project.
 
 * comment your code, but avoid relevant information
